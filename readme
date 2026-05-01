@@ -1,0 +1,2 @@
+//Build a Url shortening service using express and mangoDB
+//Accept a long URL and returned a shortened Url
